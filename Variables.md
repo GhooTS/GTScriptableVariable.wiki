@@ -13,7 +13,7 @@
   
   
 ### Creating variables and event variables
-All `Variables` and `Event Variables` can be create from project context mene
+All `Variables` and `Event Variables` can be create from project context menu
 > Variables path : Create > ScriptableVars > Vars
 
 > Event variables path : Create > ScriptableVars > EventVars
