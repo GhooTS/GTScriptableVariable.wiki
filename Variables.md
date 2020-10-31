@@ -5,7 +5,7 @@
   
    use `Reference Varaible` as a field whenever you don't know whether the class should use `variable` or constant. 
   
-   use `ReadOnly Variable` as a field whenever you need access the value of `Variable`, but you don't want to chanage it.
+   use `ReadOnly Variable` as a field whenever you need access the value of `Variable`, but you don't want to change it.
   
   By default there are 4 different variables for `int`, `float`, `bool` and `string`. That include `Variable`, `Event Variable`, `Reference Variable`, and `Readonly Variable` for those types.
   
