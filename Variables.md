@@ -1,0 +1,2 @@
+## Variables
+  `Variables` are wrappers for any type of data (preferable value type), the purpose of `Variables` is to decouple data from system, so other systems can access this data without need to know the source of the data. All `Variables` derived from scriptable object.
